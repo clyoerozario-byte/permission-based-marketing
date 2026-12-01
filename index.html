@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Permission-based email marketing and affiliate campaign execution for responsible, measurable growth.">
+  <title>Permission-Based Affiliate Marketing</title>
+  <style>
+    :root {
+      --navy: #10233f;
+      --blue: #2457d6;
+      --ink: #18243a;
+      --muted: #61708a;
+      --pale: #f3f6fc;
+      --line: #e3e9f3;
+      --white: #fff;
+      --green: #1b8a68;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--white);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    header { border-bottom: 1px solid var(--line); background: rgba(255,255,255,.96); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; color: var(--navy); letter-spacing: -.03em; }
+    .mark { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; color: white; background: var(--blue); font-weight: 900; }
+    .navlinks { display: flex; gap: 25px; align-items: center; font-size: 14px; color: var(--muted); }
+    .navlinks a { text-decoration: none; }
+    .navlinks a:hover { color: var(--blue); }
+    .button { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border-radius: 9px; background: var(--blue); color: white; font-weight: 700; text-decoration: none; border: 1px solid var(--blue); }
+    .button.secondary { background: white; color: var(--navy); border-color: var(--line); }
+    .hero { background: radial-gradient(circle at 85% 15%, #e4edff 0, transparent 34%), linear-gradient(135deg, #f8faff, #eef3ff); padding: 88px 0 82px; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 55px; align-items: center; }
+    .eyebrow { display: inline-block; color: var(--blue); background: #e8efff; border-radius: 30px; padding: 6px 12px; font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { color: var(--navy); font-size: clamp(38px, 5vw, 60px); line-height: 1.08; letter-spacing: -.045em; margin: 19px 0; }
+    .hero p { max-width: 650px; color: var(--muted); font-size: 18px; margin: 0 0 27px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-card { background: white; border: 1px solid var(--line); border-radius: 18px; padding: 27px; box-shadow: 0 18px 50px rgba(25,54,105,.08); }
+    .hero-card h3 { margin: 0 0 17px; color: var(--navy); font-size: 18px; }
+    .metric { padding: 14px 0; border-top: 1px solid var(--line); }
+    .metric strong { display: block; color: var(--navy); font-size: 17px; }
+    .metric span { color: var(--muted); font-size: 13px; }
+    section { padding: 76px 0; }
+    .section-head { max-width: 680px; margin-bottom: 34px; }
+    .section-head h2 { margin: 0 0 12px; color: var(--navy); font-size: clamp(28px, 3.5vw, 40px); letter-spacing: -.035em; line-height: 1.15; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { padding: 25px; border: 1px solid var(--line); border-radius: 14px; background: white; }
+    .card .num { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: #edf2ff; color: var(--blue); font-weight: 800; margin-bottom: 17px; }
+    .card h3 { color: var(--navy); margin: 0 0 9px; font-size: 18px; }
+    .card p { color: var(--muted); font-size: 14px; margin: 0; }
+    .band { background: var(--pale); }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .checks { list-style: none; padding: 0; margin: 0; }
+    .checks li { position: relative; padding: 0 0 15px 29px; color: var(--muted); }
+    .checks li:before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--green); font-weight: 900; }
+    .note { border-left: 4px solid var(--blue); padding: 18px 20px; background: white; border-radius: 0 10px 10px 0; color: var(--muted); font-size: 14px; }
+    .contact { background: var(--navy); color: white; }
+    .contact h2 { color: white; }
+    .contact p { color: #c6d2e5; }
+    .contact .button { background: white; color: var(--navy); border-color: white; }
+    footer { padding: 25px 0; color: var(--muted); font-size: 12px; border-top: 1px solid rgba(255,255,255,.12); background: #0b1a30; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .hero-grid, .two-col { grid-template-columns: 1fr; gap: 30px; }
+      .cards { grid-template-columns: 1fr; }
+      .hero { padding: 65px 0; }
+      .navlinks { gap: 12px; font-size: 12px; }
+      .navlinks .button { display: none; }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: min(100% - 28px, 1120px); }
+      .nav { min-height: 65px; }
+      .navlinks a:nth-child(2) { display: none; }
+      .brand { font-size: 13px; }
+      section { padding: 58px 0; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="mark">P</span><span>Permission-Based Marketing</span></div>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#approach">Our approach</a>
+      <a href="#about">About</a>
+      <a class="button" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Email · Affiliate · Campaign execution</span>
+        <h1>Responsible email marketing. Measurable affiliate growth.</h1>
+        <p>We focus on permission-based email campaigns, thoughtful offer selection and careful campaign execution—connecting relevant audiences with products and services that match their needs.</p>
+        <div class="actions">
+          <a class="button" href="#contact">Discuss a partnership</a>
+          <a class="button secondary" href="#services">Explore services</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>What we prioritise</h3>
+        <div class="metric"><strong>Permission first</strong><span>Marketing only to people who have agreed to receive it</span></div>
+        <div class="metric"><strong>Relevant offers</strong><span>Matching campaigns to audience interests and geography</span></div>
+        <div class="metric"><strong>Clear measurement</strong><span>Tracking performance and improving campaign quality</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>What we do</h2>
+        <p>Practical affiliate marketing support, built around responsible audience engagement and transparent campaign practices.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="num">01</div><h3>Email campaign strategy</h3><p>Campaign planning, audience segmentation, message development and performance review for permission-based email programmes.</p></article>
+        <article class="card"><div class="num">02</div><h3>Affiliate offer promotion</h3><p>Researching suitable affiliate offers and promoting them only through traffic sources and methods allowed by each advertiser.</p></article>
+        <article class="card"><div class="num">03</div><h3>Campaign operations</h3><p>Campaign setup, link and tracking checks, delivery coordination, reporting and ongoing optimisation.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="approach">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-head">
+          <h2>A careful, transparent approach</h2>
+          <p>Long-term affiliate partnerships depend on audience trust and compliance—not shortcuts.</p>
+        </div>
+        <ul class="checks">
+          <li>Use consent-based, properly sourced audiences.</li>
+          <li>Follow each affiliate network's rules for traffic sources, creatives and targeting.</li>
+          <li>Respect unsubscribe requests and applicable privacy and marketing laws.</li>
+          <li>Never use spam, fabricated leads, incentivised actions or misleading claims.</li>
+          <li>Review results and focus on sustainable campaign quality.</li>
+        </ul>
+      </div>
+      <div class="note"><strong>Traffic disclosure:</strong> Email promotion will be used only where the specific offer and network expressly permit it. No network affiliation, approval or advertiser partnership is claimed unless separately confirmed in writing.</div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap two-col">
+      <div class="section-head">
+        <h2>Experience in email-led marketing</h2>
+        <p>Our focus is on the fundamentals of email affiliate marketing: understanding the audience, choosing relevant offers, executing campaigns carefully and learning from performance data.</p>
+      </div>
+      <div>
+        <h3 style="margin-top:0;color:var(--navy)">Partnerships we are interested in</h3>
+        <ul class="checks">
+          <li>Affiliate networks with clear publisher terms.</li>
+          <li>Finance, insurance and other relevant lead-generation programmes.</li>
+          <li>Campaigns that explicitly accept compliant, permission-based email traffic.</li>
+          <li>International campaigns with transparent GEO and conversion requirements.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-head">
+          <h2>Let's discuss a partnership</h2>
+          <p>For affiliate networks and advertisers, we're happy to discuss permitted traffic sources, target GEOs, campaign requirements and reporting expectations.</p>
+        </div>
+        <a class="button" href="mailto:clyde.rozario01@outlook.com?subject=Affiliate%20Marketing%20Partnership">Email about a partnership</a>
+      </div>
+      <div>
+        <h3 style="margin-top:0">A straightforward conversation</h3>
+        <p>Tell us about the offer, permitted traffic sources, target countries, approval process and publisher terms. We will review the requirements before promoting any campaign.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Permission-Based Marketing</span>
+    <span>Independent affiliate marketing publisher · No network affiliation implied</span>
+  </div>
+</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
